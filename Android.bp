@@ -36,7 +36,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_hal_common",
                 "libcodec2_vndk",
                 "libutils",
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_dolby",
                 "libcodec2_store_dolby",
                 "libc++",
                 "libc",
@@ -51,7 +51,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_soft_common",
+    name: "libcodec2_soft_common_dolby",
+    stem: "libcodec2_soft_common_dolby",
     owner: "motorola",
     strip: {
         none: true,
@@ -109,7 +110,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_hal_common",
                 "libcodec2_vndk",
                 "libutils",
-                "libcodec2_soft_common",
+                "libcodec2_soft_common_dolby",
                 "libcodec2_store_dolby",
                 "libc++",
                 "libc",
