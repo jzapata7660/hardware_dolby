@@ -20,24 +20,36 @@ Include the Dolby product makefile in the device product configuration:
 $(call inherit-product, hardware/dolby/dolby.mk)
 ```
 
-The device and common trees must provide compatible audio configuration and supporting policies.
+Compatible audio configurations, supporting policies and additional device tree changes are required.
 
 ## Current status
 
-**Functional on Motorola Moto G05 running RisingOS 9 / Android 17.**
+**Partially functional on Motorola Moto G05 running RisingOS 9 / Android 17.**
 
-- Dolby Atmos launches and its main services are operational.
-- Dolby audio profiles work on both the built-in speaker and Bluetooth audio.
-- Spatial audio is working on the built-in speaker.
-- Spatial audio behavior over Bluetooth remains to be confirmed.
+- Dolby Atmos and its main services are operational.
+- Audio profiles and equalizer are working.
+- Surround virtualizer works on both the built-in speaker and Bluetooth audio.
+- Spatial Audio is not working as expected.
 
-The integration is usable, although full compatibility across all audio outputs and other ROMs is not guaranteed.
+## Known issues
+
+- Switching from Spatial Audio to another profile may cause the surround virtualizer to stop responding audibly.
+- Interrupting and resuming audio playback may trigger the same issue.
+
+**Temporary workaround:** Switch to the Custom profile and then return to the desired profile.
+
+This integration is still under development and is not yet standalone. It has only been tested on a personal build of RisingOS 9 (Android 17). Compatibility with other builds, ROMs or devices has not been verified.
 
 ## Related device trees
 
 - [Motorola Moto G05 device tree](https://github.com/jzapata7660/android_device_motorola_lamu_17)
 - [MediaTek MT6768 common device tree](https://github.com/jzapata7660/android_device_motorola_mt6768-common-17)
 
+## Credits
+
+- Motorola and Dolby — Original proprietary components.
+- [Mumba4iris](https://github.com/Mumba4iris/hardware_dolby) — Dolby integration reference.
+
 ## Notice
 
-This project contains proprietary Motorola/Dolby components extracted from stock firmware. Their inclusion here does not imply permission or a license to redistribute the proprietary binaries. All respective trademarks and rights belong to their owners.
+This project contains proprietary Motorola/Dolby components extracted from stock firmware. All respective trademarks and rights belong to their owners. Inclusion does not imply permission to redistribute these components.
