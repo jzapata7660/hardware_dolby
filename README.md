@@ -25,12 +25,12 @@ Compatible audio configurations, supporting policies and additional device tree 
 
 ## Current status
 
-**Partially functional on Motorola Moto G05 running RisingOS 9 / Android 17.**
+**Functional on Motorola Moto G05 running RisingOS 9 / Android 17, with known issues.**
 
 - Dolby Atmos and its main services are operational.
 - Audio profiles and equalizer are working.
 - Surround virtualizer works on both the built-in speaker and Bluetooth audio.
-- Spatial Audio over Bluetooth works initially on a RisingOS 9 build dated November 23, 2026, but stops working at some point. Testing is ongoing to determine the cause of this issue.
+- Spatial Audio over Bluetooth is currently functional. The previous loss of spatial processing was traced to `vdhe=0`; the original trigger remains unconfirmed and the issue has not been reproduced after reinstalling the ROM.
 
 ## Known issues
 
@@ -43,7 +43,7 @@ Both surround virtualizer issues have also been reproduced on the latest Motorol
 
 ## Development status
 
-The integration is still under development and is not yet standalone. The main focus is restoring Spatial Audio functionality.
+The integration is still under development and is not yet standalone. Testing is ongoing to verify long-term stability.
 
 Three Dolby audio effect blobs have been updated to `VVTA35.51-158-2`, but these changes have not yet been tested in a new ROM build.
 
