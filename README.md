@@ -30,7 +30,7 @@ Compatible audio configurations, supporting policies and additional device tree 
 - Dolby Atmos and its main services are operational.
 - Audio profiles and equalizer are working.
 - Surround virtualizer works on both the built-in speaker and Bluetooth audio.
-- Spatial Audio over Bluetooth is not working.
+- Spatial Audio over Bluetooth works initially on a RisingOS 9 build dated November 23, 2026, but stops working at some point. Testing is ongoing to determine the cause of this issue.
 
 ## Known issues
 
@@ -45,9 +45,9 @@ Both surround virtualizer issues have also been reproduced on the latest Motorol
 
 The integration is still under development and is not yet standalone. The main focus is restoring Spatial Audio functionality.
 
-Proprietary blobs are currently based on `VVTA35.51-158` and may soon be updated to `VVTA35.51-158-2` if necessary.
+Three Dolby audio effect blobs have been updated to `VVTA35.51-158-2`, but these changes have not yet been tested in a new ROM build.
 
-This integration has only been tested on a personal build of RisingOS 9 (Android 17). Compatibility with other builds, ROMs or devices has not been verified.
+This integration has only been tested on a personal build of RisingOS 9 (Android 17), dated November 23, 2026. Compatibility with other builds, ROMs or devices has not been verified.
 
 ## Related device trees
 
