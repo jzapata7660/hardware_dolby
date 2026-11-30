@@ -9,6 +9,7 @@ Integration of proprietary Dolby Atmos DAX3 / DMS components from the Motorola M
 | Device | Motorola Moto G05 (`lamu` / `lamul`) |
 | Platform | MediaTek MT6768 |
 | Source firmware | Motorola stock Android 15 (`VVTA35.51-158`) |
+| Latest tested stock firmware | `VVTA35.51-158-2` |
 | Target ROM | RisingOS 9 / Android 17 |
 | Integration | Built into the ROM; no root or Magisk required |
 
@@ -29,16 +30,24 @@ Compatible audio configurations, supporting policies and additional device tree 
 - Dolby Atmos and its main services are operational.
 - Audio profiles and equalizer are working.
 - Surround virtualizer works on both the built-in speaker and Bluetooth audio.
-- Spatial Audio is not working as expected.
+- Spatial Audio over Bluetooth is not working.
 
 ## Known issues
 
 - Switching from Spatial Audio to another profile may cause the surround virtualizer to stop responding audibly.
 - Interrupting and resuming audio playback may trigger the same issue.
 
+Both surround virtualizer issues have also been reproduced on the latest Motorola stock firmware (`VVTA35.51-158-2`) and are not exclusive to this port.
+
 **Temporary workaround:** Switch to the Custom profile and then return to the desired profile.
 
-This integration is still under development and is not yet standalone. It has only been tested on a personal build of RisingOS 9 (Android 17). Compatibility with other builds, ROMs or devices has not been verified.
+## Development status
+
+The integration is still under development and is not yet standalone. The main focus is restoring Spatial Audio functionality.
+
+Proprietary blobs are currently based on `VVTA35.51-158` and may soon be updated to `VVTA35.51-158-2` if necessary.
+
+This integration has only been tested on a personal build of RisingOS 9 (Android 17). Compatibility with other builds, ROMs or devices has not been verified.
 
 ## Related device trees
 
