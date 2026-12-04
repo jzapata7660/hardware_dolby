@@ -1,0 +1,16 @@
+# Dolby DMS AIDL HAL.
+hal_attribute(aidl_dms)
+
+hal_attribute_service(hal_aidl_dms, hal_aidl_dms_service)
+
+# Dolby clients.
+hal_client_domain(platform_app, hal_aidl_dms)
+hal_client_domain(platform_app_36, hal_aidl_dms)
+hal_client_domain(hal_audio_default, hal_aidl_dms)
+hal_client_domain(mediacodec, hal_aidl_dms)
+
+# Binder calls and DMS callbacks required by DAX3.
+binder_call(hal_audio_default, hal_aidl_dms_default)
+binder_call(platform_app_36, hal_aidl_dms_default)
+binder_call(hal_aidl_dms_default, hal_audio_default)
+binder_call(hal_aidl_dms_default, platform_app_36)

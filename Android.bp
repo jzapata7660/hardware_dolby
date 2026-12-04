@@ -1,6 +1,4 @@
-//
-// Automatically generated file. DO NOT MODIFY
-//
+// Motorola Dolby DAX3 prebuilt modules for lamu / MT6768.
 
 soong_namespace {
     imports: [

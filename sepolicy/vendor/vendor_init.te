@@ -1,0 +1,2 @@
+# Allow vendor_init to publish vendor Dolby properties from the product config.
+set_prop(vendor_init, vendor_mot_dolby_prop)

@@ -1,6 +1,4 @@
-#
-# Automatically generated file. DO NOT MODIFY
-#
+# Product integration for the Motorola Dolby DAX3 prebuilts.
 
 PRODUCT_SOONG_NAMESPACES += hardware/dolby
 
@@ -12,6 +10,13 @@ PRODUCT_COPY_FILES += \
     hardware/dolby/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc \
     hardware/dolby/proprietary/vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-default-service-dax.rc \
     hardware/dolby/proprietary/vendor/etc/media_codecs_dolby_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_audio.xml
+
+# Motorola Dolby feature properties.
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.dolby.dax.version=DAX3_3.12.0.8_r1
+
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.moto.general.feature.dolby_game_profile=true
 
 PRODUCT_PACKAGES += \
     libcodec2_soft_ac4dec \

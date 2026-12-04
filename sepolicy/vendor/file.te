@@ -1,0 +1,2 @@
+# Dolby DMS database and runtime state under /data/vendor/dolby.
+type vendor_dolby_file, file_type, data_file_type;

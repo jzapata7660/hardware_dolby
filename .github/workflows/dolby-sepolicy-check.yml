@@ -1,0 +1,36 @@
+name: Dolby DMS SELinux static checks
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'sepolicy/**'
+      - 'BoardConfig.mk'
+      - 'dolby.mk'
+      - 'vintf/**'
+      - 'tools/check_dolby_sepolicy.py'
+      - '.github/workflows/dolby-sepolicy-check.yml'
+  pull_request:
+    paths:
+      - 'sepolicy/**'
+      - 'BoardConfig.mk'
+      - 'dolby.mk'
+      - 'vintf/**'
+      - 'tools/check_dolby_sepolicy.py'
+      - '.github/workflows/dolby-sepolicy-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dolby-sepolicy-static:
+    name: Dolby DMS policy consistency (static only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate Dolby policy files and references
+        run: python3 tools/check_dolby_sepolicy.py
